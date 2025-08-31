@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quick Survey</title>
+  <style>
+    /* Elegant and modern survey form styling */
+    body {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      color: #333;
+    }
+    .container {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      max-width: 400px;
+      width: 90%;
+      padding: 30px 40px;
+    }
+    h2 {
+      color: #5a3391;
+      text-align: center;
+      margin-bottom: 25px;
+      font-weight: 700;
+    }
+    label {
+      display: block;
+      margin: 15px 0 5px;
+      font-weight: 600;
+      color: #4a4a4a;
+    }
+    input[type="text"],
+    select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 2px solid #bea6e2;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: border-color 0.3s;
+    }
+    input[type="text"]:focus,
+    select:focus {
+      border-color: #654ea3;
+      outline: none;
+    }
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 14px;
+      background: #5a3391;
+      color: white;
+      font-size: 18px;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #7541b0;
+    }
+    p.footer {
+      text-align: center;
+      font-size: 12px;
+      color: #999;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Quick Feedback Survey</h2>
+    <form id="surveyForm">
+      <label for="favoriteColor">What's your favorite color?</label>
+      <input type="text" id="favoriteColor" name="favoriteColor" required />
+
+      <label for="hobby">Choose your hobby:</label>
+      <select id="hobby" name="hobby" required>
+        <option value="" disabled selected>Select a hobby</option>
+        <option value="reading">Reading</option>
+        <option value="gaming">Gaming</option>
+        <option value="traveling">Traveling</option>
+        <option value="sports">Sports</option>
+      </select>
+
+      <label for="music">What music genre do you prefer?</label>
+      <select id="music" name="music" required>
+        <option value="" disabled selected>Select music genre</option>
+        <option value="pop">Pop</option>
+        <option value="rock">Rock</option>
+        <option value="hiphop">Hip-hop</option>
+        <option value="classical">Classical</option>
+      </select>
+
+      <button type="submit">Continue</button>
+    </form>
+    <p class="footer">Thank you for your participation!</p>
+  </div>
+
+  <script>
+    document.getElementById('surveyForm').addEventListener('submit', function(e) {
+      e.preventDefault(); // Prevent form submission
+      // Optionally, validate or collect data here
+      // Redirect to Rick Astley video after submission
+      window.location.href ="https://youtu.be/j5a0jTc9S10?t=1"
+    });
+  </script>
+</body>
+</html>
